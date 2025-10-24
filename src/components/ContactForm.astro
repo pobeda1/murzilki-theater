@@ -1,0 +1,90 @@
+---
+---
+
+<form
+  method="POST"
+  name="contact"
+  data-netlify="true"
+  data-netlify-honeypot="_gotcha"
+  action="/contact-success"
+  class="bg-white rounded-2xl shadow-xl p-8 max-w-2xl mx-auto"
+>
+  <input type="hidden" name="form-name" value="contact" />
+  <h2 class="text-3xl font-bold mb-6 text-gray-900">Заказать праздник</h2>
+  <p class="text-gray-600 mb-8">
+    Оставьте заявку, и мы свяжемся с вами в течение 30 минут!
+  </p>
+
+  <div class="space-y-6">
+    <div>
+      <label for="name" class="block text-sm font-semibold text-gray-700 mb-2">
+        Ваше имя *
+      </label>
+      <input
+        type="text"
+        id="name"
+        name="name"
+        required
+        class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-purple-500 focus:ring focus:ring-purple-200 focus:outline-none transition-colors"
+        placeholder="Как вас зовут?"
+      />
+    </div>
+
+    <div>
+      <label for="phone" class="block text-sm font-semibold text-gray-700 mb-2">
+        Телефон *
+      </label>
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        required
+        class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-purple-500 focus:ring focus:ring-purple-200 focus:outline-none transition-colors"
+        placeholder="+7 (___) ___-__-__"
+      />
+    </div>
+
+    <div>
+      <label for="service" class="block text-sm font-semibold text-gray-700 mb-2">
+        Услуга
+      </label>
+      <select
+        id="service"
+        name="service"
+        class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-purple-500 focus:ring focus:ring-purple-200 focus:outline-none transition-colors"
+      >
+        <option value="">Выберите услугу</option>
+        <option value="birthday">День рождения</option>
+        <option value="kindergarten">Выступление в детском саду</option>
+        <option value="animator">Аниматор на праздник</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="message" class="block text-sm font-semibold text-gray-700 mb-2">
+        Комментарий
+      </label>
+      <textarea
+        id="message"
+        name="message"
+        rows="4"
+        class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-purple-500 focus:ring focus:ring-purple-200 focus:outline-none transition-colors resize-none"
+        placeholder="Расскажите о вашем празднике: дата, количество детей, пожелания..."
+      ></textarea>
+    </div>
+
+    <!-- Honeypot -->
+    <input type="text" name="_gotcha" style="display:none" />
+
+    <button
+      type="submit"
+      class="w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white py-4 rounded-lg font-semibold hover:from-purple-700 hover:to-pink-700 transition-all shadow-lg hover:shadow-xl transform hover:scale-105"
+    >
+      Отправить заявку
+    </button>
+
+    <p class="text-sm text-gray-500 text-center">
+      Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности
+    </p>
+  </div>
+</form>

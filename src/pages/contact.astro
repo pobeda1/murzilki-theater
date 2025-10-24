@@ -1,0 +1,176 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import ContactForm from '../components/ContactForm.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+  title="Контакты - Заказать детский праздник в Ставрополе | Мурзилки"
+  description="Свяжитесь с частным театром Мурзилки для заказа детского праздника в Ставрополе. Телефон, адрес, форма заявки. Ответим в течение 30 минут!"
+>
+  <Header />
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="bg-gradient-to-br from-purple-600 to-pink-600 text-white py-16">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="text-5xl font-bold mb-6">Свяжитесь с нами</h1>
+        <p class="text-2xl opacity-95">
+          Ответим на все вопросы и поможем организовать праздник
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Info & Form -->
+    <section class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <!-- Contact Info -->
+          <div>
+            <h2 class="text-3xl font-bold text-gray-900 mb-8">Как с нами связаться</h2>
+
+            <div class="space-y-6 mb-8">
+              <div class="flex items-start">
+                <div class="text-3xl mr-4">📞</div>
+                <div>
+                  <h3 class="font-bold text-gray-900 mb-2">Телефон</h3>
+                  <a href="tel:+79123456789" class="text-purple-600 hover:text-purple-700 text-lg">
+                    +7 (912) 345-67-89
+                  </a>
+                  <p class="text-gray-600 mt-1">Звоните с 10:00 до 20:00</p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div class="text-3xl mr-4">📍</div>
+                <div>
+                  <h3 class="font-bold text-gray-900 mb-2">Адрес</h3>
+                  <p class="text-gray-700">Ставрополь, Ставропольский край</p>
+                  <p class="text-gray-600 mt-1">Выезжаем по всему городу</p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div class="text-3xl mr-4">⏰</div>
+                <div>
+                  <h3 class="font-bold text-gray-900 mb-2">Режим работы</h3>
+                  <div class="text-gray-700 space-y-1">
+                    <p>Пн-Пт: 10:00 - 20:00</p>
+                    <p>Сб-Вс: 09:00 - 21:00</p>
+                  </div>
+                  <p class="text-gray-600 mt-2">Праздники проводим в любое удобное время!</p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div class="text-3xl mr-4">💬</div>
+                <div>
+                  <h3 class="font-bold text-gray-900 mb-2">Социальные сети</h3>
+                  <div class="flex space-x-4 mt-2">
+                    <a href="#" class="text-purple-600 hover:text-purple-700 transition-colors">
+                      <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M15.07 2H8.93C3.33 2 2 3.33 2 8.93v6.14C2 20.67 3.33 22 8.93 22h6.14c5.6 0 6.93-1.33 6.93-6.93V8.93C22 3.33 20.67 2 15.07 2zm3.35 14.63h-1.4c-.46 0-.6-.36-1.42-1.18-.72-.72-.98-.82-1.15-.82-.31 0-.4.09-.4.52v1.07c0 .29-.09.47-1.01.47-1.13 0-2.37-.68-3.25-1.95-1.32-1.88-1.69-3.3-1.69-3.59 0-.17.09-.33.52-.33h1.4c.39 0 .54.18.69.57.74 2.12 1.97 3.97 2.48 3.97.19 0 .28-.09.28-.58v-2.25c-.06-.96-.56-1.04-.56-1.38 0-.14.11-.27.29-.27h2.2c.33 0 .45.17.45.55v3.04c0 .33.15.45.24.45.19 0 .35-.12.70-.47 1.08-1.21 1.85-3.08 1.85-3.08.1-.22.28-.33.64-.33h1.4c.42 0 .51.21.42.55-.17.8-1.88 3.59-1.88 3.59-.15.26-.21.37 0 .65.15.22.64.62.97.99.59.64 1.04 1.18 1.16 1.55.12.38-.07.57-.49.57z"/>
+                      </svg>
+                    </a>
+                    <a href="#" class="text-purple-600 hover:text-purple-700 transition-colors">
+                      <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-xl p-6">
+              <h3 class="font-bold text-gray-900 mb-3 text-lg">💜 Мы ответим быстро!</h3>
+              <p class="text-gray-700">
+                Обычно отвечаем на звонки и сообщения в течение 30 минут в рабочее время.
+                В выходные можем ответить чуть дольше, но обязательно свяжемся с вами!
+              </p>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div>
+            <ContactForm />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-16 bg-gray-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-center text-gray-900 mb-8">Мы работаем по всему Ставрополю</h2>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d177934.8579477453!2d41.869074!3d45.04439875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x42f04f9de57fb213%3A0xdead98f42d8c4f20!2z0KHRgtCw0LLRgNC-0L_QvtC70YwsINCh0YLQsNCy0YDQvtC_0L7Qu9GM0YHQutC40Lkg0LrRgNCw0Lk!5e0!3m2!1sru!2sru!4v1635000000000!5m2!1sru!2sru"
+            width="100%"
+            height="450"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Карта Ставрополя"
+          ></iframe>
+        </div>
+        <p class="text-center text-gray-600 mt-4">
+          Выезжаем в любой район города и ближайшие населённые пункты
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-16 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Частые вопросы</h2>
+
+        <div class="space-y-4">
+          <details class="bg-purple-50 rounded-lg p-6">
+            <summary class="font-bold text-gray-900 cursor-pointer">
+              Как быстро вы отвечаете на заявки?
+            </summary>
+            <p class="mt-4 text-gray-700">
+              В рабочее время (10:00-20:00) мы отвечаем в течение 30 минут. В выходные дни можем
+              ответить чуть дольше, но обязательно свяжемся с вами в этот же день!
+            </p>
+          </details>
+
+          <details class="bg-purple-50 rounded-lg p-6">
+            <summary class="font-bold text-gray-900 cursor-pointer">
+              Можно ли заказать праздник на завтра?
+            </summary>
+            <p class="mt-4 text-gray-700">
+              Да, мы постараемся помочь даже при срочном заказе! Позвоните нам, и мы проверим
+              доступность наших аниматоров на нужную дату.
+            </p>
+          </details>
+
+          <details class="bg-purple-50 rounded-lg p-6">
+            <summary class="font-bold text-gray-900 cursor-pointer">
+              Какие способы оплаты вы принимаете?
+            </summary>
+            <p class="mt-4 text-gray-700">
+              Мы принимаем наличные и безналичную оплату. Обычно оплата производится после
+              проведения праздника, если не оговорено иное.
+            </p>
+          </details>
+
+          <details class="bg-purple-50 rounded-lg p-6">
+            <summary class="font-bold text-gray-900 cursor-pointer">
+              Выезжаете ли вы за пределы Ставрополя?
+            </summary>
+            <p class="mt-4 text-gray-700">
+              Да, мы можем выехать в пригород и ближайшие города. Стоимость выезда обсуждается
+              отдельно в зависимости от расстояния.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

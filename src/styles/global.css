@@ -1,0 +1,61 @@
+/* Global styles - NO UNDERLINES ANYWHERE */
+
+/* AGGRESSIVE underline removal for ALL elements */
+*,
+*::before,
+*::after,
+a,
+a *,
+button,
+button *,
+a:link,
+a:visited,
+a:hover,
+a:active,
+a:focus,
+a:link *,
+a:visited *,
+a:hover *,
+a:active *,
+a:focus * {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+  text-decoration-style: none !important;
+}
+
+/* Specific removals for common elements */
+nav a,
+header a,
+footer a,
+main a,
+section a,
+div a,
+span a,
+.btn,
+a.btn,
+[class*="btn"],
+[class*="link"],
+[class*="cta"] {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+}
+
+/* Remove underlines from service cards and all their children */
+a.block,
+a.block *,
+a.inline-block,
+a.inline-block * {
+  text-decoration: none !important;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom focus styles */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #9333ea;
+  outline-offset: 2px;
+}

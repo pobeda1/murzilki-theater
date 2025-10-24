@@ -1,0 +1,36 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+
+// Blog post template - for future use when adding posts
+// Can be populated via CMS or markdown files
+
+export function getStaticPaths() {
+  // No posts yet - return empty array
+  // In future, load posts from CMS or markdown files
+  return [];
+}
+
+const { slug } = Astro.params;
+---
+
+<Layout
+  title="Статья | Мурзилки"
+  description="Полезная статья о детских праздниках от театра Мурзилки"
+>
+  <Header />
+
+  <main id="main-content">
+    <section class="py-16 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <article class="prose prose-lg max-w-none">
+          <h1>Статья в разработке</h1>
+          <p>Эта страница будет заполнена контентом позже.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

@@ -1,0 +1,196 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import Footer from '../components/Footer.astro';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TheaterGroup",
+      "@id": "https://murzilki-theater.ru/#theater",
+      "name": "Мурзилки",
+      "alternateName": "Частный театр Мурзилки",
+      "description": "Организация детских праздников в Ставрополе. Профессиональные аниматоры и актёры с 30-летним опытом работы с детьми.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ставрополь",
+        "addressRegion": "Ставропольский край",
+        "addressCountry": "RU"
+      },
+      "telephone": "+79123456789",
+      "priceRange": "₽₽",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "10:00",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday", "Sunday"],
+          "opens": "09:00",
+          "closes": "21:00"
+        }
+      ],
+      "areaServed": {
+        "@type": "City",
+        "name": "Ставрополь"
+      },
+      "url": "https://murzilki-theater.ru",
+      "founder": [
+        {
+          "@type": "Person",
+          "name": "Галина Юрьевна"
+        },
+        {
+          "@type": "Person",
+          "name": "Владлена"
+        }
+      ],
+      "foundingDate": "1993"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://murzilki-theater.ru/#organization",
+      "name": "Мурзилки",
+      "url": "https://murzilki-theater.ru",
+      "logo": "https://murzilki-theater.ru/logo.png",
+      "foundingDate": "1993",
+      "description": "Частный театр для организации детских праздников"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://murzilki-theater.ru/#website",
+      "url": "https://murzilki-theater.ru",
+      "name": "Мурзилки - Детские праздники в Ставрополе",
+      "publisher": {
+        "@id": "https://murzilki-theater.ru/#organization"
+      }
+    }
+  ]
+};
+---
+
+<Layout
+  title="Мурзилки - Организация детских праздников в Ставрополе | Аниматоры и актёры"
+  description="Частный театр Мурзилки в Ставрополе. Профессиональные аниматоры и актёры организуют незабываемые дни рождения и выступления в детских садах. 30 лет опыта!"
+>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+
+  <Header />
+
+  <main id="main-content">
+    <Hero />
+
+    <!-- Services Overview -->
+    <section class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-4xl font-bold text-gray-900 mb-4">Наши услуги</h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Создаём волшебство на детских праздниках уже 30 лет! Галина Юрьевна и Владлена —
+            профессиональные актрисы с огромным опытом работы с детьми.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <ServiceCard
+            title="Дни рождения"
+            description="Организуем незабываемый день рождения для вашего ребёнка с весёлыми играми, конкурсами и подарками!"
+            icon="🎂"
+            href="/services/birthday"
+            price="От 3500₽"
+          />
+
+          <ServiceCard
+            title="Выступления в детских садах"
+            description="Профессиональные театральные постановки и интерактивные представления для детских садов Ставрополя."
+            icon="🎭"
+            href="/services/kindergarten"
+            price="От 5000₽"
+          />
+
+          <ServiceCard
+            title="Аниматоры и актёры"
+            description="Опытные аниматоры в ярких костюмах любимых персонажей создадут праздничное настроение на вашем мероприятии."
+            icon="🎪"
+            href="/services/animators"
+            price="От 2500₽"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="py-16 bg-gradient-to-b from-purple-50 to-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-4xl font-bold text-gray-900 mb-4">Почему выбирают нас?</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+          <!-- Image -->
+          <div class="order-2 lg:order-1">
+            <img
+              src="/birthday-celebration.jpg"
+              alt="Празднование дня рождения"
+              class="rounded-2xl shadow-2xl w-full h-auto"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Features -->
+          <div class="order-1 lg:order-2 grid grid-cols-1 sm:grid-cols-2 gap-8">
+            <div class="text-center">
+              <div class="text-5xl mb-4">⭐</div>
+              <h3 class="text-xl font-bold mb-2 text-gray-900">30 лет опыта</h3>
+              <p class="text-gray-600">Создаём праздники с 1993 года</p>
+            </div>
+
+            <div class="text-center">
+              <div class="text-5xl mb-4">🎓</div>
+              <h3 class="text-xl font-bold mb-2 text-gray-900">Профессионализм</h3>
+              <p class="text-gray-600">Актёрское образование и постоянное развитие</p>
+            </div>
+
+            <div class="text-center">
+              <div class="text-5xl mb-4">💝</div>
+              <h3 class="text-xl font-bold mb-2 text-gray-900">Индивидуальный подход</h3>
+              <p class="text-gray-600">Учитываем желания ребёнка и родителей</p>
+            </div>
+
+            <div class="text-center">
+              <div class="text-5xl mb-4">😊</div>
+              <h3 class="text-xl font-bold mb-2 text-gray-900">Радость детей</h3>
+              <p class="text-gray-600">Видим счастливые лица на каждом празднике</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-gradient-to-r from-purple-600 to-pink-600 text-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-4xl font-bold mb-6">Готовы заказать праздник?</h2>
+        <p class="text-xl mb-8 opacity-95">
+          Позвоните нам или оставьте заявку — мы свяжемся с вами в течение 30 минут!
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="/contact" class="no-underline bg-white text-purple-600 px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-100 transition-all shadow-xl inline-block" style="text-decoration: none !important;">
+            Оставить заявку
+          </a>
+          <a href="tel:+79123456789" class="no-underline bg-purple-900 bg-opacity-50 backdrop-blur text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-opacity-70 transition-all shadow-xl border-2 border-white inline-block" style="text-decoration: none !important;">
+            📞 +7 (912) 345-67-89
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

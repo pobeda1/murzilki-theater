@@ -1,0 +1,153 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+  title="О нас - Мурзилки | Частный театр в Ставрополе"
+  description="Познакомьтесь с командой Мурзилки: Галина Юрьевна и Владлена — профессиональные актрисы с 30-летним опытом организации детских праздников в Ставрополе."
+>
+  <Header />
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-purple-600 to-pink-600 text-white py-16">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="text-5xl font-bold mb-6">О нас</h1>
+        <p class="text-2xl opacity-95">
+          Создаём радость и волшебство с 1993 года
+        </p>
+      </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <!-- Text Content -->
+          <div>
+            <h2 class="text-4xl font-bold text-gray-900 mb-6">Наша история</h2>
+
+            <p class="text-gray-700 leading-relaxed mb-6 text-lg">
+              Частный театр «Мурзилки» был основан в 1993 году двумя талантливыми актрисами —
+              Галиной Юрьевной и её дочерью Владленой. За 30 лет работы мы провели тысячи
+              праздников и подарили радость десяткам тысяч детей в Ставрополе и Ставропольском крае.
+            </p>
+
+            <p class="text-gray-700 leading-relaxed mb-6 text-lg">
+              Наш театр начинался как небольшая труппа энтузиастов, влюблённых в своё дело.
+              Сегодня «Мурзилки» — это признанный бренд в мире детских праздников Ставрополя,
+              символ качества и профессионализма.
+            </p>
+
+            <p class="text-gray-700 leading-relaxed text-lg">
+              Мы не просто проводим праздники — мы создаём незабываемые воспоминания. Каждое
+              выступление для нас — это возможность подарить ребёнку сказку, в которую он сможет
+              поверить и запомнить на всю жизнь.
+            </p>
+          </div>
+
+          <!-- Image -->
+          <div class="relative">
+            <img
+              src="/theater-performance.jpg"
+              alt="Театральное выступление"
+              class="rounded-2xl shadow-2xl w-full h-auto"
+              loading="lazy"
+            />
+            <div class="absolute -bottom-6 -right-6 bg-gradient-to-br from-purple-500 to-pink-500 text-white p-6 rounded-xl shadow-xl">
+              <div class="text-4xl font-bold">30+</div>
+              <div class="text-sm">лет опыта</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-16 bg-gradient-to-b from-purple-50 to-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">Наша команда</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <!-- Galina -->
+          <div class="bg-white rounded-2xl shadow-xl p-8 text-center">
+            <div class="w-32 h-32 bg-gradient-to-br from-purple-400 to-pink-400 rounded-full mx-auto mb-6 flex items-center justify-center text-6xl">
+              👩
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900 mb-2">Галина Юрьевна</h3>
+            <p class="text-purple-600 font-semibold mb-4">Основатель и режиссёр</p>
+            <p class="text-gray-600 leading-relaxed">
+              Актриса с высшим театральным образованием. 30 лет опыта работы с детьми.
+              Создала уникальную методику проведения детских праздников, сочетающую
+              театральное мастерство и педагогический подход.
+            </p>
+          </div>
+
+          <!-- Vladlena -->
+          <div class="bg-white rounded-2xl shadow-xl p-8 text-center">
+            <div class="w-32 h-32 bg-gradient-to-br from-pink-400 to-orange-400 rounded-full mx-auto mb-6 flex items-center justify-center text-6xl">
+              👩
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900 mb-2">Владлена</h3>
+            <p class="text-purple-600 font-semibold mb-4">Актриса и аниматор</p>
+            <p class="text-gray-600 leading-relaxed">
+              Продолжает семейное дело, привнося в него свежие идеи и современные подходы.
+              Специализируется на работе с дошкольниками. Знает, как найти подход к каждому ребёнку
+              и создать атмосферу настоящего праздника.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">Наши ценности</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="text-center p-6">
+            <div class="text-6xl mb-4">🎭</div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Профессионализм</h3>
+            <p class="text-gray-600">
+              Постоянное совершенствование навыков, изучение новых методик и подходов к работе с детьми.
+            </p>
+          </div>
+
+          <div class="text-center p-6">
+            <div class="text-6xl mb-4">❤️</div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Любовь к детям</h3>
+            <p class="text-gray-600">
+              Искренняя забота о каждом ребёнке, внимание к его желаниям и особенностям характера.
+            </p>
+          </div>
+
+          <div class="text-center p-6">
+            <div class="text-6xl mb-4">✨</div>
+            <h3 class="text-xl font-bold text-gray-900 mb-3">Творчество</h3>
+            <p class="text-gray-600">
+              Каждый праздник — это уникальное представление, созданное специально для вашего ребёнка.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-16 bg-gradient-to-r from-purple-600 to-pink-600 text-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-4xl font-bold mb-6">Давайте создадим праздник вместе!</h2>
+        <p class="text-xl mb-8 opacity-95">
+          Свяжитесь с нами, чтобы обсудить ваш праздник
+        </p>
+        <a href="/contact" class="no-underline bg-white text-purple-600 px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-100 transition-all shadow-xl inline-block" style="text-decoration: none !important;">
+          Связаться с нами
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

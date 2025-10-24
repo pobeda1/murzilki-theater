@@ -1,0 +1,72 @@
+---
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="bg-gray-900 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+      <!-- About -->
+      <div>
+        <h3 class="text-xl font-bold mb-4 flex items-center">
+          <span class="text-2xl mr-2">🎭</span>
+          Мурзилки
+        </h3>
+        <p class="text-gray-400 mb-4">
+          Частный театр в Ставрополе. Создаём незабываемые детские праздники с 1993 года.
+        </p>
+        <div class="flex space-x-4">
+          <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="ВКонтакте">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M15.07 2H8.93C3.33 2 2 3.33 2 8.93v6.14C2 20.67 3.33 22 8.93 22h6.14c5.6 0 6.93-1.33 6.93-6.93V8.93C22 3.33 20.67 2 15.07 2zm3.35 14.63h-1.4c-.46 0-.6-.36-1.42-1.18-.72-.72-.98-.82-1.15-.82-.31 0-.4.09-.4.52v1.07c0 .29-.09.47-1.01.47-1.13 0-2.37-.68-3.25-1.95-1.32-1.88-1.69-3.3-1.69-3.59 0-.17.09-.33.52-.33h1.4c.39 0 .54.18.69.57.74 2.12 1.97 3.97 2.48 3.97.19 0 .28-.09.28-.58v-2.25c-.06-.96-.56-1.04-.56-1.38 0-.14.11-.27.29-.27h2.2c.33 0 .45.17.45.55v3.04c0 .33.15.45.24.45.19 0 .35-.12.7-.47 1.08-1.21 1.85-3.08 1.85-3.08.1-.22.28-.33.64-.33h1.4c.42 0 .51.21.42.55-.17.8-1.88 3.59-1.88 3.59-.15.26-.21.37 0 .65.15.22.64.62 .97.99.59.64 1.04 1.18 1.16 1.55.12.38-.07.57-.49.57z"/>
+            </svg>
+          </a>
+          <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Telegram">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Contacts -->
+      <div>
+        <h3 class="text-xl font-bold mb-4">Контакты</h3>
+        <ul class="space-y-3 text-gray-400">
+          <li>
+            <a href="tel:+79123456789" class="no-underline hover:text-white transition-colors flex items-center" style="text-decoration: none !important;">
+              <span class="mr-2">📞</span>
+              +7 (912) 345-67-89
+            </a>
+          </li>
+          <li class="flex items-start">
+            <span class="mr-2 mt-1">📍</span>
+            <span>Ставрополь, Ставропольский край</span>
+          </li>
+          <li class="flex items-start">
+            <span class="mr-2 mt-1">⏰</span>
+            <div>
+              <div>Пн-Пт: 10:00 - 20:00</div>
+              <div>Сб-Вс: 09:00 - 21:00</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-xl font-bold mb-4">Навигация</h3>
+        <ul class="space-y-2 text-gray-400">
+          <li><a href="/" class="no-underline hover:text-white transition-colors" style="text-decoration: none !important;">Главная</a></li>
+          <li><a href="/about" class="no-underline hover:text-white transition-colors" style="text-decoration: none !important;">О нас</a></li>
+          <li><a href="/services" class="no-underline hover:text-white transition-colors" style="text-decoration: none !important;">Услуги</a></li>
+          <li><a href="/blog" class="no-underline hover:text-white transition-colors" style="text-decoration: none !important;">Блог</a></li>
+          <li><a href="/contact" class="no-underline hover:text-white transition-colors" style="text-decoration: none !important;">Контакты</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+      <p>&copy; {currentYear} Мурзилки. Все права защищены.</p>
+    </div>
+  </div>
+</footer>

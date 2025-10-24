@@ -1,0 +1,74 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+
+// Blog structure only - no actual posts yet
+// In the future, posts can be added here or via CMS
+---
+
+<Layout
+  title="Блог - Советы по организации детских праздников | Мурзилки"
+  description="Полезные статьи о детских праздниках, советы по выбору аниматора, идеи для дня рождения и многое другое от профессионалов театра Мурзилки."
+>
+  <Header />
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="bg-gradient-to-br from-purple-600 to-pink-600 text-white py-16">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="text-5xl font-bold mb-6">Блог</h1>
+        <p class="text-2xl opacity-95">
+          Советы и идеи для незабываемых детских праздников
+        </p>
+      </div>
+    </section>
+
+    <!-- Coming Soon -->
+    <section class="py-16 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div class="text-8xl mb-8">📝</div>
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">Скоро здесь появятся статьи!</h2>
+        <p class="text-xl text-gray-600 mb-8">
+          Мы готовим для вас полезные материалы о детских праздниках:
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto text-left">
+          <div class="bg-purple-50 rounded-lg p-6">
+            <h3 class="font-bold text-gray-900 mb-2">💡 Идеи для праздников</h3>
+            <p class="text-gray-600">Тематические вечеринки, игры, конкурсы</p>
+          </div>
+
+          <div class="bg-pink-50 rounded-lg p-6">
+            <h3 class="font-bold text-gray-900 mb-2">🎭 Выбор персонажа</h3>
+            <p class="text-gray-600">Какой герой подойдёт вашему ребёнку</p>
+          </div>
+
+          <div class="bg-blue-50 rounded-lg p-6">
+            <h3 class="font-bold text-gray-900 mb-2">📋 Чек-листы</h3>
+            <p class="text-gray-600">Что нужно для успешного праздника</p>
+          </div>
+
+          <div class="bg-yellow-50 rounded-lg p-6">
+            <h3 class="font-bold text-gray-900 mb-2">⭐ Наш опыт</h3>
+            <p class="text-gray-600">Истории из 30-летней практики</p>
+          </div>
+        </div>
+
+        <div class="mt-12">
+          <p class="text-gray-600 mb-6">А пока вы можете:</p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="/services" class="no-underline bg-gradient-to-r from-purple-600 to-pink-600 text-white px-8 py-4 rounded-full text-lg font-semibold hover:from-purple-700 hover:to-pink-700 transition-all shadow-lg inline-block" style="text-decoration: none !important;">
+              Посмотреть услуги
+            </a>
+            <a href="/contact" class="no-underline bg-white text-purple-600 border-2 border-purple-600 px-8 py-4 rounded-full text-lg font-semibold hover:bg-purple-50 transition-all inline-block" style="text-decoration: none !important;">
+              Связаться с нами
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

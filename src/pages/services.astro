@@ -1,0 +1,171 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+  title="Услуги - Организация детских праздников в Ставрополе | Мурзилки"
+  description="Полный спектр услуг для детских праздников в Ставрополе: дни рождения, выступления в детских садах, аниматоры и актёры. Профессионально, ярко, незабываемо!"
+>
+  <Header />
+
+  <main id="main-content">
+    <!--Hero -->
+    <section class="bg-gradient-to-br from-purple-600 to-pink-600 text-white py-16">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="text-5xl font-bold mb-6">Наши услуги</h1>
+        <p class="text-2xl opacity-95">
+          Создаём незабываемые праздники для детей в Ставрополе
+        </p>
+      </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Частный театр «Мурзилки» предлагает полный спектр услуг для организации детских праздников.
+            Наши профессиональные актёры с 30-летним опытом создадут волшебную атмосферу на вашем мероприятии!
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+          <ServiceCard
+            title="Дни рождения"
+            description="Организуем незабываемый день рождения для вашего ребёнка с весёлыми играми, конкурсами и подарками!"
+            icon="🎂"
+            href="/services/birthday"
+            price="От 3500₽"
+          />
+
+          <ServiceCard
+            title="Выступления в детских садах"
+            description="Профессиональные театральные постановки и интерактивные представления для детских садов Ставрополя."
+            icon="🎭"
+            href="/services/kindergarten"
+            price="От 5000₽"
+          />
+
+          <ServiceCard
+            title="Аниматоры и актёры"
+            description="Опытные аниматоры в ярких костюмах любимых персонажей создадут праздничное настроение на вашем мероприятии."
+            icon="🎪"
+            href="/services/animators"
+            price="От 2500₽"
+          />
+        </div>
+
+        <!-- Additional Info -->
+        <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-8 md:p-12">
+          <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">Что входит в наши программы</h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="flex items-start">
+              <div class="text-3xl mr-4">✨</div>
+              <div>
+                <h3 class="font-bold text-gray-900 mb-2">Профессиональные актёры</h3>
+                <p class="text-gray-600">С театральным образованием и педагогическим опытом</p>
+              </div>
+            </div>
+
+            <div class="flex items-start">
+              <div class="text-3xl mr-4">🎭</div>
+              <div>
+                <h3 class="font-bold text-gray-900 mb-2">Яркие костюмы</h3>
+                <p class="text-gray-600">Качественные костюмы любимых персонажей</p>
+              </div>
+            </div>
+
+            <div class="flex items-start">
+              <div class="text-3xl mr-4">🎮</div>
+              <div>
+                <h3 class="font-bold text-gray-900 mb-2">Интерактивные игры</h3>
+                <p class="text-gray-600">Конкурсы, эстафеты, квесты для разных возрастов</p>
+              </div>
+            </div>
+
+            <div class="flex items-start">
+              <div class="text-3xl mr-4">🎵</div>
+              <div>
+                <h3 class="font-bold text-gray-900 mb-2">Музыкальное сопровождение</h3>
+                <p class="text-gray-600">Профессиональное звуковое оборудование</p>
+              </div>
+            </div>
+
+            <div class="flex items-start">
+              <div class="text-3xl mr-4">🎁</div>
+              <div>
+                <h3 class="font-bold text-gray-900 mb-2">Подарки</h3>
+                <p class="text-gray-600">Призы для конкурсов и подарок имениннику</p>
+              </div>
+            </div>
+
+            <div class="flex items-start">
+              <div class="text-3xl mr-4">📸</div>
+              <div>
+                <h3 class="font-bold text-gray-900 mb-2">Фотосессия</h3>
+                <p class="text-gray-600">Яркие фото с героями праздника</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="py-16 bg-gradient-to-b from-purple-50 to-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl font-bold text-center text-gray-900 mb-12">Почему выбирают нас</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="text-center">
+            <div class="text-5xl mb-4">⭐</div>
+            <h3 class="text-xl font-bold mb-2 text-gray-900">30 лет опыта</h3>
+            <p class="text-gray-600">Проводим праздники с 1993 года</p>
+          </div>
+
+          <div class="text-center">
+            <div class="text-5xl mb-4">🎓</div>
+            <h3 class="text-xl font-bold mb-2 text-gray-900">Профессионализм</h3>
+            <p class="text-gray-600">Актёрское образование и постоянное развитие</p>
+          </div>
+
+          <div class="text-center">
+            <div class="text-5xl mb-4">💝</div>
+            <h3 class="text-xl font-bold mb-2 text-gray-900">Индивидуальный подход</h3>
+            <p class="text-gray-600">Учитываем желания ребёнка и родителей</p>
+          </div>
+
+          <div class="text-center">
+            <div class="text-5xl mb-4">😊</div>
+            <h3 class="text-xl font-bold mb-2 text-gray-900">Радость детей</h3>
+            <p class="text-gray-600">Видим счастливые лица на каждом празднике</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-16 bg-gradient-to-r from-purple-600 to-pink-600 text-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-4xl font-bold mb-6">Готовы заказать праздник?</h2>
+        <p class="text-xl mb-8 opacity-95">
+          Позвоните нам или оставьте заявку — мы свяжемся с вами в течение 30 минут!
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="/contact" class="no-underline bg-white text-purple-600 px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-100 transition-all shadow-xl inline-block" style="text-decoration: none !important;">
+            Оставить заявку
+          </a>
+          <a href="tel:+79123456789" class="no-underline bg-purple-900 bg-opacity-50 backdrop-blur text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-opacity-70 transition-all shadow-xl border-2 border-white inline-block" style="text-decoration: none !important;">
+            📞 +7 (912) 345-67-89
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>
